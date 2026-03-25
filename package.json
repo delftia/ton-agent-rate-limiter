@@ -1,0 +1,25 @@
+{
+  "name": "ton-agent-shield-single-package",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/apps/api/src/index.js",
+    "dev": "tsx apps/api/src/index.ts",
+    "bot": "tsx apps/api/src/scripts/start-bot.ts",
+    "demo": "tsx apps/api/src/scripts/demo.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "grammy": "^1.38.2",
+    "openai": "^4.104.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.13.14",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
